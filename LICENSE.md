@@ -1,4 +1,4 @@
-
+advanced Scripts for blade ball offers the most advanced blade ball Script, with auto-upgrade and auto-heal. Perfect for dominating any match.
 
 
 
